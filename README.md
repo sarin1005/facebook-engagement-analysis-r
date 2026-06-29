@@ -120,3 +120,9 @@ Regression diagnostics included:
 ## Notes
 
 This repository is intended to demonstrate the implementation of a data analysis workflow in R using social media data.
+
+---
+
+## Acknowledgements
+
+The Brand Personality dictionary used in this analysis was provided as part of the course materials (MKTG5504 Big Data in Marketing, The University of Western Australia) and is included here solely to demonstrate the analysis workflow.
